@@ -1,0 +1,8 @@
+{
+  "origin": "https://workbench.example.test:8443",
+  "rp_id": "workbench.example.test",
+  "bind_host": "192.168.50.10",
+  "port": 8443,
+  "cert_path": "D:\\gate03-example\\cert.pem",
+  "key_path": "D:\\gate03-example\\key.pem"
+}

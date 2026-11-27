@@ -1,0 +1,8 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.private-data/
+artifacts/
+test/__isolated_auth_home__/
+${rolledBack.generation}
